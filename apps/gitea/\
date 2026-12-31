@@ -1,0 +1,9 @@
+#!/bin/bash
+set -e
+
+podname=$(kubectl get pods -n gitea --no-headers \
+  | grep manual-backup \
+  | awk '{print $1}')
+
+kubectl describe pod "$podname" -n gitea
+kubectl logs "$podname" -n gitea
