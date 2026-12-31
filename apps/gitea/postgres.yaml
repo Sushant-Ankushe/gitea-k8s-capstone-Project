@@ -15,7 +15,7 @@ metadata:
 spec:
   clusterIP: None                     # headless: DNS returns the pod IP
   selector:
-    app.kubernetes.io/name: postgresql
+    app.kubernetes.io/name: postgres
   ports:
     - name: postgres
       port: 5432
